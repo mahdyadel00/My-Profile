@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Mahdy Adel
+N:Adel;Mahdy;;;
+ORG:Polygon Software Company
+TITLE:Senior Backend Developer
+TEL;TYPE=CELL,VOICE:+201122907742
+URL:https://www.linkedin.com/in/mahdy-adel-1391471aa/
+URL:https://github.com/mahdyadel00/
+ADR;TYPE=WORK:;;Cairo;Cairo;;Egypt
+NOTE:PHP, Laravel, RESTful APIs, MySQL, Filament, Vue.js
+END:VCARD

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#001030">
+  <meta name="description" content="Mahdy Adel - Senior Backend Developer">
+  <title>Mahdy Adel | Senior Backend Developer</title>
+  <style>
+    :root{
+      --navy:#001030; --navy2:#062454; --gold:#e0a020;
+      --blue:#2d8cff; --white:#fff; --muted:#cbd5e1;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; min-height:100vh; font-family:Inter,Arial,sans-serif;
+      color:var(--white);
+      background:
+        radial-gradient(circle at 85% 0%,#123b78 0,transparent 30%),
+        linear-gradient(145deg,#000b22 0%,var(--navy) 48%,#061d45 100%);
+      padding:22px;
+    }
+    .wrap{max-width:780px;margin:auto}
+    .card{
+      border:1px solid var(--gold); border-radius:24px; overflow:hidden;
+      background:rgba(0,16,48,.90);
+      box-shadow:0 25px 80px rgba(0,0,0,.45);
+    }
+    header{text-align:center;padding:36px 24px 26px}
+    .mark{
+      width:78px;height:78px;margin:0 auto 24px;border:2px solid var(--gold);
+      border-radius:12px;transform:rotate(45deg);display:grid;place-items:center
+    }
+    .mark span{transform:rotate(-45deg);font-weight:900;font-size:34px;color:var(--gold)}
+    h1{font-size:42px;margin:0 0 8px;letter-spacing:.3px}
+    .role{font-size:21px;color:var(--gold);font-weight:700}
+    .company{margin-top:7px;color:#a9d2ff}
+    .divider{height:1px;margin:0 24px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    section{padding:24px}
+    .row{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid rgba(45,140,255,.20)}
+    .ico{
+      flex:0 0 46px;width:46px;height:46px;border:1px solid var(--gold);
+      border-radius:50%;display:grid;place-items:center;color:var(--gold);
+      font-weight:800;font-size:14px
+    }
+    .label{color:var(--gold);font-weight:700;font-size:14px;margin-bottom:5px}
+    .value{font-size:17px;line-height:1.5;overflow-wrap:anywhere}
+    a{color:var(--white);text-decoration:none}
+    a:hover{color:var(--gold)}
+    .skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+    .tag{border:1px solid var(--gold);border-radius:999px;padding:7px 12px;background:rgba(224,160,32,.08)}
+    .actions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+    .btn{
+      padding:14px 12px;border:1px solid var(--gold);border-radius:12px;
+      text-align:center;font-weight:700;background:rgba(224,160,32,.10)
+    }
+    .btn.primary{background:var(--gold);color:var(--navy)}
+    .btn:hover{background:var(--gold);color:var(--navy)}
+    .footer{text-align:center;color:var(--muted);font-size:13px;padding:0 24px 28px}
+    @media(max-width:560px){
+      body{padding:10px}.card{border-radius:18px}h1{font-size:34px}
+      .actions{grid-template-columns:1fr}.row{gap:12px}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <main class="card">
+    <header>
+      <div class="mark"><span>M</span></div>
+      <h1>Mahdy Adel</h1>
+      <div class="role">Senior Backend Developer</div>
+      <div class="company">Polygon Software Company · Cairo, Egypt</div>
+    </header>
+
+    <div class="divider"></div>
+
+    <section>
+      <div class="row">
+        <div class="ico">☎</div>
+        <div><div class="label">PHONE</div>
+          <div class="value"><a href="tel:+201122907742">01122907742</a></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="ico">in</div>
+        <div><div class="label">LINKEDIN</div>
+          <div class="value"><a href="https://www.linkedin.com/in/mahdy-adel-1391471aa/" target="_blank" rel="noopener">linkedin.com/in/mahdy-adel-1391471aa</a></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="ico">GH</div>
+        <div><div class="label">GITHUB</div>
+          <div class="value"><a href="https://github.com/mahdyadel00/" target="_blank" rel="noopener">github.com/mahdyadel00</a></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="ico">&lt;/&gt;</div>
+        <div><div class="label">SKILLS</div>
+          <div class="skills">
+            <span class="tag">PHP</span><span class="tag">Laravel</span>
+            <span class="tag">RESTful APIs</span><span class="tag">MySQL</span>
+            <span class="tag">Filament</span><span class="tag">Vue.js</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="ico">⌖</div>
+        <div><div class="label">LOCATION</div><div class="value">Cairo, Egypt</div></div>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="tel:+201122907742">Call</a>
+        <a class="btn" href="https://www.linkedin.com/in/mahdy-adel-1391471aa/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/mahdyadel00/" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mahdy-adel.vcf" download>Save Contact</a>
+      </div>
+    </section>
+
+    <div class="footer">Scan the QR → Open Profile → Save Contact</div>
+  </main>
+</div>
+</body>
+</html>
